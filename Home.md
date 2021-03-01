@@ -46,5 +46,6 @@
 
 <p align="justify">SEO Plans are a highly respected authority on local SEO Gold Coast digital marketing and link building. To learn how they can help grow your business, <a href="https://seoplans.net.au/">check out SEO Plans today</a>!</p>
 
-Source: https://seoagencygoldcoast.populiser.com/
+Source: https://seoagencygoldcoast(dot)populiser(dot)com/
+ 
  
